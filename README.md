@@ -8,7 +8,7 @@ A role-based learning platform where students discover courses, watch lessons an
 | **Track** | Frontend |
 | **Type** | Individual capstone |
 | **Current phase** | Planning and architecture |
-| **Figma** | _add public link here_ |
+| **Figma** | https://www.figma.com/design/ikRkb1gnn4jgpEfbn82BrH/EduCore-LMS-Design-System?node-id=0-1&t=eyImWYuBTGC9C5qc-1 |
 
 ## 1. Problem
 Online learners can easily lose their place when courses lack clear structure and progress feedback. Instructors need one simple place to organise and publish lessons. EduCore addresses both.
